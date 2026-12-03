@@ -1,0 +1,583 @@
+/* ==========================================================================
+   INTELLECTA — Dynamic Age-Adaptive Design Tokens & Global Styles
+   ========================================================================== */
+
+:root {
+  /* Core Brand Pastels */
+  --brand-lavender: #9f8fef;
+  --brand-lavender-soft: #ede8ff;
+  --brand-mint: #5cc9ad;
+  --brand-mint-soft: #e0f9f2;
+  --brand-gold: #f5c249;
+  --brand-gold-soft: #fff5d9;
+  --brand-peach: #ffad87;
+  --brand-peach-soft: #ffece2;
+  --brand-pink: #f79ac0;
+  --brand-pink-soft: #ffe8f2;
+  --brand-blue: #72b9f5;
+  --brand-blue-soft: #e7f4ff;
+
+  /* Default Neutrals */
+  --bg-page: #fdfaf5;
+  --bg-surface: #ffffff;
+  --bg-surface-muted: #f7f4fc;
+  --bg-hero: linear-gradient(135deg, #f3eeff 0%, #e5faf4 55%, #fff6df 100%);
+  --text-primary: #1e2433;
+  --text-secondary: #535c73;
+  --text-muted: #78829a;
+  --border-color: #e8e3f3;
+  --shadow-sm: 0 4px 14px rgba(54, 45, 95, 0.05);
+  --shadow-md: 0 10px 30px rgba(54, 45, 95, 0.08);
+  --shadow-lg: 0 20px 46px rgba(54, 45, 95, 0.12);
+
+  /* Accent defaults */
+  --accent-primary: #7c69ef;
+  --accent-primary-hover: #6752e3;
+  --accent-secondary: #3eb89a;
+  --accent-warm: #f3b73f;
+
+  /* Adaptive Geometry & Typography defaults */
+  --font-display: 'Fredoka', 'Nunito', system-ui, -apple-system, sans-serif;
+  --font-body: 'Nunito', 'Inter', system-ui, -apple-system, sans-serif;
+  --radius-sm: 12px;
+  --radius-md: 18px;
+  --radius-lg: 24px;
+  --radius-pill: 9999px;
+  --touch-target: 44px;
+  --card-padding: 1.5rem;
+  --section-gap: 2rem;
+  --base-font-size: 16px;
+}
+
+/* --------------------------------------------------------------------------
+   Tier 1: Ages 1–5 (Early Explorers)
+   Soft colourful cartoon theme: Cream, Peach, Light Pink, Mint
+   Extra-large rounded cards, big touch targets, joyful rounded typography
+   -------------------------------------------------------------------------- */
+[data-age-tier='early-explorers'] {
+  --bg-page: #fffaf2;
+  --bg-surface: #ffffff;
+  --bg-surface-muted: #fff1e8;
+  --bg-hero: linear-gradient(135deg, #ffebe3 0%, #ffe8f3 48%, #e4faf3 100%);
+  --text-primary: #2b2338;
+  --text-secondary: #594b6b;
+  --text-muted: #7f6f91;
+  --border-color: #ffdcd0;
+  --accent-primary: #ff7e6b;
+  --accent-primary-hover: #f36551;
+  --accent-secondary: #43bfa0;
+  --accent-warm: #f6b93b;
+  --font-display: 'Fredoka', 'Nunito', cursive, sans-serif;
+  --font-body: 'Nunito', 'Fredoka', sans-serif;
+  --radius-sm: 18px;
+  --radius-md: 26px;
+  --radius-lg: 34px;
+  --touch-target: 56px;
+  --card-padding: 1.75rem;
+  --section-gap: 2.25rem;
+  --base-font-size: 18px;
+}
+
+/* --------------------------------------------------------------------------
+   Tier 2: Ages 6–10 (Junior Discoverers)
+   Playful illustrated theme: Soft Blue, Mint, Lavender
+   -------------------------------------------------------------------------- */
+[data-age-tier='junior-discoverers'] {
+  --bg-page: #f7fbff;
+  --bg-surface: #ffffff;
+  --bg-surface-muted: #eef7ff;
+  --bg-hero: linear-gradient(135deg, #e5f3ff 0%, #e4faf3 50%, #efeaff 100%);
+  --text-primary: #1c2840;
+  --text-secondary: #495a7a;
+  --text-muted: #6e7f9e;
+  --border-color: #d7e8fb;
+  --accent-primary: #4c9be8;
+  --accent-primary-hover: #3586d6;
+  --accent-secondary: #42be9f;
+  --accent-warm: #f5b942;
+  --font-display: 'Fredoka', 'Plus Jakarta Sans', sans-serif;
+  --font-body: 'Nunito', 'Inter', sans-serif;
+  --radius-sm: 14px;
+  --radius-md: 22px;
+  --radius-lg: 28px;
+  --touch-target: 48px;
+  --card-padding: 1.5rem;
+  --section-gap: 2rem;
+  --base-font-size: 16.5px;
+}
+
+/* --------------------------------------------------------------------------
+   Tier 3: Ages 11–15 (Knowledge Seekers)
+   Modern pastel learning theme: Lavender, Soft Blue, Slate
+   -------------------------------------------------------------------------- */
+[data-age-tier='knowledge-seekers'] {
+  --bg-page: #f8f7fc;
+  --bg-surface: #ffffff;
+  --bg-surface-muted: #f0edfa;
+  --bg-hero: linear-gradient(135deg, #ede9fe 0%, #e7f2ff 60%, #e6faf5 100%);
+  --text-primary: #1e293b;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --border-color: #e2ddf5;
+  --accent-primary: #7c69ef;
+  --accent-primary-hover: #6551de;
+  --accent-secondary: #3eb89a;
+  --accent-warm: #eab308;
+  --font-display: 'Plus Jakarta Sans', 'Inter', sans-serif;
+  --font-body: 'Inter', 'Plus Jakarta Sans', sans-serif;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --touch-target: 44px;
+  --card-padding: 1.35rem;
+  --section-gap: 1.75rem;
+  --base-font-size: 15.5px;
+}
+
+/* --------------------------------------------------------------------------
+   Tier 4: Ages 16–20 (Young Scholars)
+   Minimal professional dashboard: Clean Cream/White + refined Lavender/Mint
+   -------------------------------------------------------------------------- */
+[data-age-tier='young-scholars'] {
+  --bg-page: #fcfbf8;
+  --bg-surface: #ffffff;
+  --bg-surface-muted: #f5f3fa;
+  --bg-hero: linear-gradient(135deg, #f6f4fc 0%, #effaf6 65%, #fdfaf1 100%);
+  --text-primary: #161b26;
+  --text-secondary: #414b5e;
+  --text-muted: #687387;
+  --border-color: #e7e5ef;
+  --accent-primary: #6b5be2;
+  --accent-primary-hover: #5848cc;
+  --accent-secondary: #2ea689;
+  --accent-warm: #d99b26;
+  --font-display: 'Plus Jakarta Sans', 'Inter', sans-serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --touch-target: 40px;
+  --card-padding: 1.25rem;
+  --section-gap: 1.5rem;
+  --base-font-size: 15px;
+}
+
+/* --------------------------------------------------------------------------
+   Base Reset & Layout
+   -------------------------------------------------------------------------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-size: var(--base-font-size);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+.age-theme-root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-size: var(--base-font-size);
+  transition: background-color 0.35s ease, color 0.25s ease;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-display {
+  font-family: var(--font-display);
+  margin: 0;
+  line-height: 1.22;
+  letter-spacing: -0.01em;
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+.main-content {
+  flex: 1;
+  padding: 1.75rem 0 3.5rem;
+}
+
+/* --------------------------------------------------------------------------
+   Reusable Surface & Button Primitives
+   -------------------------------------------------------------------------- */
+.surface-card {
+  background: var(--bg-surface);
+  border: 1.5px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: var(--card-padding);
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+}
+
+.surface-card-interactive:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--brand-lavender);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: var(--touch-target);
+  padding: 0.65rem 1.25rem;
+  border-radius: var(--radius-pill);
+  border: 1.5px solid transparent;
+  font-weight: 700;
+  font-size: 0.96rem;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.btn-primary {
+  background: var(--accent-primary);
+  color: #ffffff;
+  box-shadow: 0 6px 18px rgba(108, 92, 231, 0.24);
+}
+
+.btn-primary:hover {
+  background: var(--accent-primary-hover);
+  transform: translateY(-1px);
+}
+
+.btn-secondary {
+  background: var(--brand-mint-soft);
+  color: #165e4c;
+  border-color: #a9ead9;
+}
+
+.btn-secondary:hover {
+  background: #cef5ea;
+}
+
+.btn-soft {
+  background: var(--bg-surface-muted);
+  color: var(--text-primary);
+  border-color: var(--border-color);
+}
+
+.btn-soft:hover {
+  border-color: var(--accent-primary);
+  background: var(--brand-lavender-soft);
+}
+
+.btn-lg {
+  min-height: calc(var(--touch-target) + 8px);
+  padding: 0.85rem 1.65rem;
+  font-size: 1.05rem;
+}
+
+.pill-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.35rem 0.8rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.82rem;
+  font-weight: 700;
+  background: var(--brand-lavender-soft);
+  color: #4f3fb8;
+}
+
+/* --------------------------------------------------------------------------
+   Navbar & Footer
+   -------------------------------------------------------------------------- */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(12px);
+  border-bottom: 1.5px solid var(--border-color);
+}
+
+.navbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 70px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.nav-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.5rem 0.85rem;
+  border-radius: var(--radius-pill);
+  font-weight: 700;
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+  background: transparent;
+  border: none;
+  transition: all 0.18s ease;
+}
+
+.nav-link:hover {
+  background: var(--bg-surface-muted);
+  color: var(--text-primary);
+}
+
+.nav-link.active {
+  background: var(--brand-lavender-soft);
+  color: var(--accent-primary);
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.stat-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.4rem 0.75rem;
+  border-radius: var(--radius-pill);
+  font-weight: 800;
+  font-size: 0.86rem;
+  border: 1.5px solid var(--border-color);
+  background: var(--bg-surface);
+}
+
+.stat-chip.stars {
+  background: var(--brand-gold-soft);
+  border-color: #f6df98;
+  color: #8f5c00;
+}
+
+.stat-chip.streak {
+  background: var(--brand-peach-soft);
+  border-color: #ffd0bc;
+  color: #9b3d17;
+}
+
+.mobile-menu-btn {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  border: 1.5px solid var(--border-color);
+  background: var(--bg-surface);
+  color: var(--text-primary);
+}
+
+.mobile-drawer {
+  display: none;
+  padding: 0.75rem 1.25rem 1.25rem;
+  border-top: 1px solid var(--border-color);
+  background: var(--bg-surface);
+}
+
+.mobile-drawer.open {
+  display: block;
+}
+
+.site-footer {
+  background: var(--bg-surface);
+  border-top: 1.5px solid var(--border-color);
+  padding: 2.25rem 0 1.75rem;
+  margin-top: auto;
+}
+
+/* --------------------------------------------------------------------------
+   Grids & Responsive Helpers
+   -------------------------------------------------------------------------- */
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.grid-categories {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.25rem;
+}
+
+[data-age-tier='early-explorers'] .grid-categories {
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 1.5rem;
+}
+
+/* --------------------------------------------------------------------------
+   Hero & Learning Specific Styles
+   -------------------------------------------------------------------------- */
+.hero-banner {
+  background: var(--bg-hero);
+  border: 1.5px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  box-shadow: var(--shadow-md);
+  display: grid;
+  grid-template-columns: 1.45fr 1fr;
+  gap: 1.75rem;
+  align-items: center;
+}
+
+.callout-box {
+  border-radius: var(--radius-md);
+  padding: 1.15rem 1.35rem;
+  border: 1.5px solid;
+}
+
+.callout-tip {
+  background: var(--brand-peach-soft);
+  border-color: #ffcab3;
+  color: #5b2611;
+}
+
+.callout-bubble {
+  background: var(--brand-blue-soft);
+  border-color: #bfe1ff;
+  color: #163d66;
+}
+
+.callout-deep {
+  background: var(--brand-lavender-soft);
+  border-color: #d6ccff;
+  color: #30216e;
+}
+
+.callout-verified {
+  background: var(--brand-mint-soft);
+  border-color: #aeead8;
+  color: #124c3d;
+}
+
+.progress-track {
+  width: 100%;
+  height: 11px;
+  border-radius: var(--radius-pill);
+  background: var(--bg-surface-muted);
+  overflow: hidden;
+  border: 1px solid var(--border-color);
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: var(--radius-pill);
+  background: linear-gradient(90deg, var(--accent-primary), var(--accent-secondary));
+  transition: width 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Modal Backdrop */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: rgba(24, 22, 42, 0.56);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  overflow-y: auto;
+}
+
+.modal-panel {
+  width: 100%;
+  max-width: 780px;
+  max-height: 92vh;
+  overflow-y: auto;
+  background: var(--bg-surface);
+  border-radius: var(--radius-lg);
+  border: 2px solid var(--border-color);
+  box-shadow: var(--shadow-lg);
+  padding: 2rem;
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 960px) {
+  .nav-links {
+    display: none;
+  }
+  .mobile-menu-btn {
+    display: inline-flex;
+  }
+  .hero-banner {
+    grid-template-columns: 1fr;
+    padding: 1.5rem;
+  }
+  .grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .grid-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .grid-2,
+  .grid-3,
+  .grid-4 {
+    grid-template-columns: 1fr;
+  }
+  .stat-chip .hide-mobile {
+    display: none;
+  }
+  .modal-panel {
+    padding: 1.25rem;
+  }
+  .hero-banner {
+    padding: 1.25rem;
+  }
+}

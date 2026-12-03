@@ -1,0 +1,109 @@
+/* ==========================================================================
+   INTELLECTA — Gentle SVG & UI Idle Animations
+   ========================================================================== */
+
+@keyframes floatSlow {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes twinklePulse {
+  0%,
+  100% {
+    opacity: 0.45;
+    transform: scale(0.9);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.15);
+  }
+}
+
+@keyframes blinkEyes {
+  0%,
+  92%,
+  100% {
+    transform: scaleY(1);
+  }
+  96% {
+    transform: scaleY(0.1);
+  }
+}
+
+@keyframes sparkGlow {
+  0%,
+  100% {
+    filter: drop-shadow(0 0 4px rgba(245, 194, 73, 0.35));
+    transform: scale(1);
+  }
+  50% {
+    filter: drop-shadow(0 0 10px rgba(159, 143, 239, 0.55));
+    transform: scale(1.06);
+  }
+}
+
+@keyframes popIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.94) translateY(8px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes confettiBounce {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(6deg);
+  }
+}
+
+.avatar-float {
+  animation: floatSlow 3.6s ease-in-out infinite;
+}
+
+.avatar-twinkle {
+  transform-origin: center;
+  transform-box: fill-box;
+  animation: twinklePulse 2.4s ease-in-out infinite;
+}
+
+.avatar-blink {
+  transform-origin: center;
+  transform-box: fill-box;
+  animation: blinkEyes 4.5s ease-in-out infinite;
+}
+
+.logo-spark {
+  transform-origin: center;
+  transform-box: fill-box;
+  animation: sparkGlow 3s ease-in-out infinite;
+}
+
+.animate-pop-in {
+  animation: popIn 0.28s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-celebrate {
+  animation: confettiBounce 1.8s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .avatar-float,
+  .avatar-twinkle,
+  .avatar-blink,
+  .logo-spark,
+  .animate-celebrate {
+    animation: none;
+  }
+}
